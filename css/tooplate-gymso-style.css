@@ -6,30 +6,6 @@ https://www.tooplate.com/view/2119-gymso-fitness
 
 */
 
-  @font-face {
-      font-family: 'Plain';
-      src: url('../fonts/Plain-Regular.woff2') format('woff2'),
-          url('../fonts/Plain-Regular.woff') format('woff');
-      font-weight: normal;
-      font-style: normal;
-  }
-
-  @font-face {
-      font-family: 'Plain';
-      src: url('../fonts/Plain-Light.woff2') format('woff2'),
-          url('../fonts/Plain-Light.woff') format('woff');
-      font-weight: 300;
-      font-style: normal;
-  }
-
-  @font-face {
-      font-family: 'Plain';
-      src: url('../fonts/Plain-Bold.woff2') format('woff2'),
-          url('../fonts/Plain-Bold.woff') format('woff');
-      font-weight: bold;
-      font-style: normal;
-  }
-
   :root {
     --primary-color:        #78cdff;
     --white-color:          #ffffff;
@@ -40,7 +16,7 @@ https://www.tooplate.com/view/2119-gymso-fitness
     --link-color:           #404040;
     --p-color:              #666262;
 
-    --base-font-family:     'Plain', sans-serif;
+    --base-font-family:     system-ui, -apple-system, "Segoe UI", sans-serif;
     --font-weight-bold:     bold;
     --font-weight-normal:   normal;
     --font-weight-light:    300;
