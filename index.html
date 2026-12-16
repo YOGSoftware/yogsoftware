@@ -109,7 +109,9 @@
         .hero-actions .btn:hover { color: #201d3b; background: #fff; }
         .project-links { margin-top: 1rem; gap: 6px 20px; }
         .project-links a { color: #fff; font-weight: 500; text-decoration: underline; text-underline-offset: .22em; }
-        .hero-actions a:focus-visible, .project-links a:focus-visible { outline: 3px solid #ffc659; outline-offset: 4px; }
+        .hero-actions a:focus-visible, .project-links a:focus-visible, #contact a:focus-visible { outline: 3px solid #ffc659; outline-offset: 4px; }
+        .site-footer a { color: #4f3ab3; font-weight: 600; text-decoration: underline; text-underline-offset: .2em; }
+        .site-footer a:focus-visible { outline: 3px solid #4f3ab3; outline-offset: 4px; }
         @media (max-width: 991px) {
             .hero-actions, .project-links { justify-content: center; }
             .hero-text, .hero img { max-width: 32rem; margin: auto; }
@@ -168,7 +170,7 @@
                         <div class="project-links">
                             <a href="https://github.com/YOGSoftware/YOG-Universe">Source code</a>
                             <a href="https://github.com/YOGSoftware/YOG-Universe/blob/main/LICENSE" rel="license">MIT License</a>
-                            <a href="/universe/privacy.html">Privacy and sharing</a>
+                            <a href="/universe/privacy.html">Privacy</a>
                         </div>
                     </div>
                 </div>
@@ -400,25 +402,18 @@
                        style="font-size:1.1rem; padding:15px 38px; background:linear-gradient(135deg,#667eea 0%,#764ba2 100%); color:#fff; border-radius:50px; border:none; font-weight:700; box-shadow:0 10px 30px rgba(102,126,234,0.25);">
                         Get in Touch
                     </a>
+                    <div class="project-links justify-content-center">
+                        <a href="mailto:office@yogsoftware.com">office@yogsoftware.com</a>
+                        <a href="tel:+16572233228">(657) 223-3228</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- FOOTER -->
-    <footer class="site-footer">
-        <div class="container">
-            <div class="row">
-                <div class="ml-auto col-lg-5 col-md-6">
-                    <p><a href="/universe/privacy.html">Privacy and sharing</a></p>
-                    <p class="copyright-text">Copyright &copy; 2025–2026 YOG Software LLC. <a href="/website-notices.txt">Website credits and licenses</a></p>
-                </div>
-                <div class="d-flex justify-content-center mx-auto col-lg-6 col-md-6 col-12">
-                    <p class="mr-4"><i class="fa fa-envelope-o mr-1"></i><a href="mailto:office@yogsoftware.com">office@yogsoftware.com</a></p>
-                    <p><i class="fa fa-phone mr-1"></i> (657)223-3228</p>
-                </div>
-            </div>
-        </div>
+    <footer class="site-footer text-center py-4">
+        <p class="copyright-text mb-0">&copy; 2026 YOG Software LLC · <a href="/universe/privacy.html">Privacy</a></p>
     </footer>
 
     <script src="js/jquery.min.js"></script>

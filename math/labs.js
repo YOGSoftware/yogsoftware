@@ -55,7 +55,7 @@ function mast() {
   </div>`;
   $('#foot').innerHTML=`<a href="./math-labs.html">${icon('book')} Math labs</a>
     <span id="privacy"></span>
-    ${site ? '<a href="universe/privacy.html#practice">Privacy and sharing</a>' : ''}
+    ${site ? '<a href="universe/privacy.html#practice">Privacy</a>' : ''}
     ${site && book ? '' : `<a href="${editionLink}">${site?'Get YOG Universe':installed?'Return to School':'Learning studio'} ${icon('external')}</a>`}`;
   updateCount();
 }
