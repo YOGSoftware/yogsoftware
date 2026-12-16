@@ -4,7 +4,8 @@
     <title>YOG Universe - Decentralized STEM Learning</title>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=Edge">
-    <meta name="description" content="YOG Universe is a personalized STEM learning platform built around decentralized education, local learning ownership, and a knowledge-sharing ecosystem.">
+    <meta name="description" content="YOG Universe is an open-source K–12 study app. Try math lessons in your browser or download the MIT-licensed software to study offline.">
+    <meta name="referrer" content="no-referrer">
     <meta name="keywords" content="STEM education, decentralized education, Education Web3, knowledge network, personalized learning">
     <meta name="author" content="YOG Software LLC">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -99,7 +100,28 @@
             transition: all 0.3s ease;
         }
         .github-btn:hover { transform: translateY(-4px); color: #171717; text-decoration: none; box-shadow: 0 15px 35px rgba(0,0,0,0.25); }
+        .hero { padding: 7rem 0 3rem; overflow: hidden; }
+        .hero-text h1 { font-size: clamp(2rem, 10.8vw, 3.5rem); font-weight: 800; line-height: 1.15; }
+        .hero-text h3 { font-size: clamp(1.35rem, 5.8vw, 1.8rem); font-weight: 400; }
+        .hero-actions, .project-links { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+        .hero-actions .btn { padding: 14px 20px; color: #fff; border-radius: 50px; font-size: clamp(1rem, 4vw, 1.1rem); font-weight: 700; border: 1px solid rgba(255,255,255,.65); }
+        .hero-actions .get-zip { background: linear-gradient(135deg, #504cc1, #74429b); border-color: transparent; }
+        .hero-actions .btn:hover { color: #201d3b; background: #fff; }
+        .project-links { margin-top: 1rem; gap: 6px 20px; }
+        .project-links a { color: #fff; font-weight: 500; text-decoration: underline; text-underline-offset: .22em; }
+        .hero-actions a:focus-visible, .project-links a:focus-visible { outline: 3px solid #ffc659; outline-offset: 4px; }
+        @media (max-width: 991px) {
+            .hero-actions, .project-links { justify-content: center; }
+            .hero-text, .hero img { max-width: 32rem; margin: auto; }
+            .hero img { width: 100%; }
+        }
+        @media (max-width: 480px) {
+            .project-links { gap: 8px 14px; font-size: .91rem; }
+            .hero-actions { flex-direction: column; }
+            .hero-actions .btn { width: min(100%, 19rem); }
+        }
     </style>
+    <noscript><style>[data-aos] { opacity: 1 !important; transform: none !important; pointer-events: auto !important; }</style></noscript>
 </head>
 
 <body data-spy="scroll" data-target="#navbarNav" data-offset="50">
@@ -120,7 +142,7 @@
                     <li class="nav-item"><a href="#contact" class="nav-link smoothScroll">Contact</a></li>
                 </ul>
                 <ul class="social-icon ml-lg-3">
-                    <li><a href="https://github.com/YOGSoftware/Contextual-Epistemic-Graph" target="_blank" rel="noopener" class="fa fa-github" aria-label="GitHub"></a></li>
+                    <li><a href="https://github.com/YOGSoftware/YOG-Universe" class="fa fa-github" aria-label="YOG Universe on GitHub"></a></li>
                 </ul>
             </div>
         </div>
@@ -134,14 +156,19 @@
                 <div class="col-lg-6 col-md-12 mx-auto">
                     <div class="hero-text text-center text-lg-left">
                         <div data-aos="fade-up" data-aos-delay="300" style="color: rgba(255,255,255,0.8); font-size: 0.9rem; letter-spacing: 3px; text-transform: uppercase; font-weight: 600; margin-bottom: 15px;">Education, Driven by the Learner</div>
-                        <h1 class="text-white" data-aos="fade-up" data-aos-delay="400" style="font-size: 3.5rem; font-weight: 800; line-height: 1.15;">YOG Universe</h1>
-                        <h3 class="text-white" data-aos="fade-up" data-aos-delay="500" style="font-weight: 300; font-size: 1.8rem;">STEM Learning + Decentralized Networks</h3>
+                        <h1 class="text-white" data-aos="fade-up" data-aos-delay="400">YOG Universe</h1>
+                        <h3 class="text-white" data-aos="fade-up" data-aos-delay="500">Open-source learning for K–12</h3>
                         <p class="text-white mt-4" data-aos="fade-up" data-aos-delay="600" style="font-size: 1.12rem; line-height: 1.8; color: rgba(255,255,255,0.9);">
-                            Download a K–12 library for your computer. Learners can practice as guests, and families or classrooms can exchange selected lessons by invitation.
+                            Practice on your computer without an account. Study offline after setup, or connect to a school and exchange lessons by invitation.
                         </p>
-                        <div class="mt-4" data-aos="fade-up" data-aos-delay="700">
-                            <a href="/universe/" class="btn btn-lg" style="font-size: 1.15rem; padding: 15px 32px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; border-radius: 50px; border: none; font-weight: 700; margin-right: 10px;">Download YOG Universe</a>
-                            <a href="#economy" class="btn btn-lg smoothScroll" style="font-size: 1.15rem; padding: 14px 30px; background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.5); border-radius: 50px; font-weight: 600;">How It Works</a>
+                        <div class="mt-4 hero-actions">
+                            <a href="https://github.com/YOGSoftware/YOG-Universe/archive/refs/heads/main.zip" class="btn get-zip"><i class="fa fa-download" aria-hidden="true"></i> Download ZIP from GitHub</a>
+                            <a href="/universe/" class="btn">Setup guide</a>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/YOGSoftware/YOG-Universe">Source code</a>
+                            <a href="https://github.com/YOGSoftware/YOG-Universe/blob/main/LICENSE" rel="license">MIT License</a>
+                            <a href="/universe/privacy.html">Privacy and sharing</a>
                         </div>
                     </div>
                 </div>
@@ -243,7 +270,7 @@
                 <div class="col-lg-8 mx-auto text-center" data-aos="fade-up" data-aos-delay="700">
                     <p style="color:rgba(255,255,255,0.72); font-size:1rem; line-height:1.8;">The long-term vision is a living knowledge network where learning is not just consumed—it can be verified, contributed to, and recognized.</p>
                     <a href="https://github.com/YOGSoftware/Contextual-Epistemic-Graph" target="_blank" rel="noopener" class="github-btn mt-3">
-                        <i class="fa fa-github" style="font-size:1.25rem;"></i> Explore the Open-Source Project
+                        <i class="fa fa-github" aria-hidden="true" style="font-size:1.25rem;"></i> Explore the Contextual Epistemic Graph
                     </a>
                 </div>
             </div>
@@ -384,7 +411,7 @@
             <div class="row">
                 <div class="ml-auto col-lg-5 col-md-6">
                     <p><a href="/universe/privacy.html">Privacy and sharing</a></p>
-                    <p class="copyright-text">Copyright &copy; 2025 YOG Software LLC. <a href="/website-notices.txt">Website credits and licenses</a></p>
+                    <p class="copyright-text">Copyright &copy; 2025–2026 YOG Software LLC. <a href="/website-notices.txt">Website credits and licenses</a></p>
                 </div>
                 <div class="d-flex justify-content-center mx-auto col-lg-6 col-md-6 col-12">
                     <p class="mr-4"><i class="fa fa-envelope-o mr-1"></i><a href="mailto:office@yogsoftware.com">office@yogsoftware.com</a></p>

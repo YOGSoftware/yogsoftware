@@ -3,37 +3,75 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171734">
-  <meta name="description" content="Download YOG Universe and run a K–12 learning library on your own computer. Study offline and share activities by invitation.">
+  <meta name="theme-color" content="#fbfaff">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Download YOG Universe from GitHub. Run the open-source study studio or the full K–12 library on your computer.">
   <title>Download YOG Universe · YOG Software</title>
+  <link rel="icon" href="../yog-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="download.css">
 </head>
 <body>
-  <header><a href="/">YOG Software</a><a href="#setup">Installation guide</a></header>
+  <header>
+    <a href="/" class="brand"><img src="../yog-mark.svg" alt="" width="32" height="32">YOG Software</a>
+    <nav aria-label="Download guide">
+      <a href="#setup">Installation</a>
+      <a href="privacy.html">Privacy and sharing</a>
+    </nav>
+  </header>
   <main>
     <section class="hero" aria-labelledby="title">
-      <div class="intro">
-        <p class="eyebrow">K–12 learning library</p>
+      <div>
+        <p class="eyebrow">Open-source K–12 study app</p>
         <h1 id="title">YOG Universe</h1>
-        <p class="lead">Study on your computer as a guest. When you choose to connect, you can download lessons by invitation or use an account on your school’s server.</p>
-        <div class="actions"><a class="download" download href="YOG-Universe.zip">Download for desktop</a><a href="YOG-Universe.zip.sha256">SHA-256 checksum</a></div>
-        <p><a href="privacy.html">Privacy and sharing</a></p>
-        <p class="requires">ZIP for Windows, macOS and Linux · Requires Python 3.12–3.14</p>
+        <p class="lead">Practice in your browser without an account. Download the full library to explore 52 learning units and 156 questions offline after setup.</p>
+        <div class="actions">
+          <a class="download" href="https://github.com/YOGSoftware/YOG-Universe/archive/refs/heads/main.zip">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg>
+            Download ZIP from GitHub
+          </a>
+          <a href="https://github.com/YOGSoftware/YOG-Universe">View source</a>
+        </div>
+        <p class="requires">Windows, macOS and Linux · Python 3.12–3.14</p>
+        <p class="license">YOG Universe code is open source under the <a href="https://github.com/YOGSoftware/YOG-Universe/blob/main/LICENSE" rel="license">MIT License</a>. See the <a href="https://github.com/YOGSoftware/YOG-Universe/blob/main/THIRD-PARTY-NOTICES.md">separate notices for learning materials and dependencies</a>.</p>
       </div>
-      <figure><img alt="YOG Universe learning platform artwork" src="universe.jpeg" width="720" height="720"></figure>
+      <figure><img alt="Wooden figure holding a glowing geometric shape" src="universe.jpeg" width="720" height="720"></figure>
     </section>
-    <section id="setup" aria-labelledby="steps"><h2 id="steps">Start your first lesson</h2>
+    <aside aria-label="Privacy summary">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 4 9 8 11 4-2 8-6 8-11V5zM8.5 12l2.5 2.5 4.5-5"/></svg>
+      <p><strong>Where does my work go?</strong> Guest practice on your computer stays local. If you open a school’s site, its server receives your answers even as a guest. GitHub handles the ZIP download. <a href="privacy.html">Read the privacy notice</a></p>
+    </aside>
+    <section id="setup" aria-labelledby="steps">
+      <h2 id="steps">Set up the full library</h2>
       <ol>
-        <li><h3>Get ready</h3><p>Install <a href="https://www.python.org/downloads/">Python 3.12, 3.13 or 3.14</a> if needed. Download and extract the entire YOG Universe ZIP.</p></li>
-        <li><h3>Open your local library</h3><p>Open <strong>Start YOG Universe.cmd</strong> on Windows or <strong>Start YOG Universe.command</strong> on Mac. On Linux, run <code>python3 start.py</code> in the extracted folder. Keep the launcher open while learning.</p></li>
-        <li><h3>Choose a grade</h3><p>The app opens in your browser. Pick kindergarten through grade 12, choose a lesson and try its practice questions. The 52 core units and 156 sample questions come with the download.</p></li>
+        <li>
+          <h3>Extract the ZIP</h3>
+          <p>Install <a href="https://www.python.org/downloads/">Python 3.12, 3.13 or 3.14</a> if needed. GitHub packages the latest <strong>main</strong> branch. Extract the entire ZIP and open <strong>YOG-Universe-main</strong>.</p>
+        </li>
+        <li>
+          <h3>Start the local service</h3>
+          <p>Open <strong>Start YOG Universe.cmd</strong> on Windows or <strong>Start YOG Universe.command</strong> on macOS. On Linux, run <code>python3 start.py</code> in the extracted folder.</p>
+        </li>
+        <li>
+          <h3>Choose a grade</h3>
+          <p>The first launch downloads Python packages and opens School in your browser. Keep the launcher open, choose a grade and try a lesson. Press <kbd>Ctrl+C</kbd> in the launcher to stop.</p>
+        </li>
       </ol>
     </section>
-    <section class="notes" aria-label="Offline use and community sharing">
-      <div><h2>Learning offline</h2><p>The first launch downloads the Python runtime dependencies. After setup, you can disconnect and use the included lessons, quizzes and course catalog. For a disconnected first install, see the wheelhouse instructions in <strong>GETTING-STARTED.md</strong>.</p></div>
-      <div><h2>Joining a community</h2><p>Open Community when someone invites you. You choose when to connect and which materials to save. To host, create a local administrator and configure a reachable HTTPS sharing address using the included guide.</p></div>
+    <section class="notes" aria-label="More setup options">
+      <div>
+        <h2>Just the study studio</h2>
+        <p>The studio is a static website. You can run its learning quests and journal on your computer without installing the school service. Follow the <a href="https://github.com/YOGSoftware/YOG-Universe#run-the-static-study-studio-on-its-own">standalone instructions</a> in the ZIP’s README.</p>
+      </div>
+      <div>
+        <h2>Offline setup and sharing</h2>
+        <p>After installation, the bundled lessons work offline. The <a href="https://github.com/YOGSoftware/YOG-Universe/blob/main/GETTING-STARTED.md">full guide</a> covers installing on a disconnected computer and using Community to exchange lesson packs by invitation.</p>
+      </div>
     </section>
   </main>
-  <footer><a href="/">YOG Software LLC</a><a href="privacy.html">Privacy</a><a href="mailto:office@yogsoftware.com">office@yogsoftware.com</a></footer>
+  <footer>
+    <a href="/">YOG Software LLC</a>
+    <a href="privacy.html">Privacy and sharing</a>
+    <a href="mailto:office@yogsoftware.com">office@yogsoftware.com</a>
+  </footer>
 </body>
 </html>

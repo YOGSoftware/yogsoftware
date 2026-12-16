@@ -9,6 +9,7 @@
     // AOS ANIMATION
     AOS.init({
       disable: 'mobile',
+      disableMutationObserver: true,
       duration: 800,
       anchorPlacement: 'center-bottom'
     });
@@ -16,7 +17,7 @@
 
     // SMOOTHSCROLL NAVBAR
     $(function() {
-      $('.navbar a, .hero-text a').on('click', function(event) {
+      $('.smoothScroll[href^="#"]').on('click', function(event) {
         var $anchor = $(this);
         $('html, body').stop().animate({
             scrollTop: $($anchor.attr('href')).offset().top - 49
