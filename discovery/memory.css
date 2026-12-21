@@ -1,0 +1,13 @@
+.keepsake{margin:18px 0 10px;text-align:left;font:600 1rem/1.5 Nunito,system-ui,sans-serif;color:var(--ink,#253142);overflow-wrap:anywhere}
+.keepsake summary,.keepsake a{color:var(--accent,#834020);font-weight:850;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.keepsake summary{padding:8px 0;display:list-item}
+.keepsake .memory-idea{margin:5px 0 12px;font-size:1rem}
+.keepsake [role=group]{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 15px}
+.keepsake button{cursor:pointer;background:transparent;color:inherit;border:1px solid var(--line,#c4b49a);font:750 .9rem/1.25 Nunito,system-ui,sans-serif;min-height:40px;padding:8px 12px;border-radius:8px}
+.keepsake button[aria-pressed=true],.keepsake .keep-button{background:var(--accent,#834020);color:var(--on,#fffbef);border-color:transparent}
+.keepsake button:hover{border-color:currentColor}
+.keepsake label,.keepsake small{font-size:.92rem;display:block;line-height:1.45;margin:10px 0}
+.keepsake small{font-size:.83rem;font-weight:600}
+.keepsake textarea{font:inherit;color:inherit;display:block;background:transparent;border:1px solid var(--line,#c4b49a);border-radius:8px;resize:vertical;padding:10px;width:100%;margin:5px 0;box-sizing:border-box}
+.keepsake :focus-visible{outline:3px solid var(--accent,#834020);outline-offset:3px}
+.keepsake [role=status]{font-size:.95rem;font-weight:750}

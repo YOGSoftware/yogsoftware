@@ -1,0 +1,175 @@
+@import url("./skills.css");
+/* One learning path for School, the standalone studio and the browser edition. */
+.jp-wrap{padding-block:26px 36px}
+.jp{container:journey / inline-size;--jp-shadow:0 3px 0 #e8dcc5;--jp-green:#12594e;color:var(--ink);font:610 1rem/1.48 Nunito,system-ui,sans-serif}
+.jp [hidden]{display:none!important}
+.jp-icon{flex:none;width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.jp :where(.jp-heading,.jp-row,.jp-picks,.jp-due,.jp-options,.jp-actions,.jp-kicker,.jp-try,.jp-link,.jp-select,.jp-start,.jp-extras a,.jp-options button){display:flex;align-items:center}
+.jp :where(.jp-heading,.jp-row){justify-content:space-between;gap:10px 20px;flex-wrap:wrap}
+.jp-heading{margin-bottom:20px;scroll-margin-top:20px}
+.jp h1{margin:0;font:570 clamp(1.85rem,3.5cqw,2.55rem)/1.16 var(--serif);letter-spacing:-.045em}
+.jp :where(.jp-picks,.jp-actions){gap:12px}
+.jp :where(.jp-link,.jp-select,.jp-due,.jp-options button,.jp-actions a,.jp-actions button,.jp-extras a,.jp-stop){
+  appearance:none;cursor:pointer;text-decoration:none;font:815 .98rem/1.35 Nunito,system-ui,sans-serif;gap:9px;border:none;background:none;padding:0;color:inherit
+}
+.jp :is(a,button,select,input,summary):focus-visible{outline:3px solid #9e4817;outline-offset:3px}
+.jp .jp-select{border:1px solid var(--line);border-radius:10px;background:var(--panel);position:relative;min-width:0;font-size:.94rem}
+.jp-select:first-child{color:var(--jp-green)}
+.jp-select>svg,.jp-select>span{pointer-events:none;position:absolute;top:50%;transform:translateY(-50%)}
+.jp-select>svg:first-child{left:13px}
+.jp-select>span{left:39px;font-size:.78rem;text-transform:uppercase;letter-spacing:.07em}
+.jp-select>svg:last-child{right:12px;width:1em}
+.jp-select select{cursor:pointer;width:100%;min-width:0;min-height:44px;appearance:none;border:0;background:transparent;color:var(--ink);font:inherit;padding:8px 38px 8px 14px;border-radius:10px;letter-spacing:-.01em}
+.jp-select.jp-goal select{padding-left:89px}
+.jp-select:hover{border-color:var(--hi)}
+.jp-status:not(:empty),.jp .jp-due{padding:11px 16px;border-radius:10px;margin:0 0 13px;color:var(--jp-green);background:#e3f0e6}
+.jp-status:not(:empty){background:#fff1cf;color:var(--accent)}
+.jp-due svg:last-child{margin-left:auto}
+.jp .jp-landscape{position:relative;isolation:isolate;background:var(--panel);border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px #8768324d,var(--jp-shadow)}
+.jp-hero{position:relative;isolation:isolate;background:#021933;color:#fff9eb;display:flex;flex-direction:column;justify-content:space-between}
+.jp-hero::before{position:absolute;inset:0;z-index:-1;content:"";background:
+  linear-gradient(0deg,#021933 0,#021933f2 13%,#02193380 27%,transparent 41%),
+  linear-gradient(90deg,#03193260 0%,#031932d9 26%,#03193298 37%,transparent 54%),
+  url(journey.webp) center top / 100% auto no-repeat}
+.jp-copy{padding:clamp(26px,3.5cqw,44px) 0 0 clamp(26px,4cqw,50px);width:46%;min-height:23.6cqw;text-shadow:0 1px 5px #03142e,0 1px 12px #03142e}
+.jp-kicker{font-size:.76rem;font-weight:900;line-height:1.3;text-transform:uppercase;letter-spacing:.11em;gap:9px}
+.jp-copy .jp-kicker{color:var(--gold)}
+.jp-kicker .jp-icon{width:1.6em;height:1.6em}
+.jp-copy h2{color:inherit;letter-spacing:-.048em;font:540 clamp(2.25rem,4.6cqw,3.55rem)/1.07 var(--serif);margin:13px 0 10px;text-wrap:balance;outline:none}
+.jp-copy p,.jp-try p,.jp-plan p{margin:0;text-wrap:pretty}
+.jp-copy p{color:#fff9eb;max-width:41ch;font-size:clamp(1rem,1.75cqw,1.17rem);font-weight:650;line-height:1.4}
+.jp .jp-actions{margin-top:21px;gap:clamp(14px,2.3cqw,28px);flex-wrap:wrap}
+.jp .jp-actions :is(button,a){display:inline-flex;align-items:center;min-height:44px;font-size:1rem}
+.jp .jp-actions .jp-start{padding:13px 20px;border-radius:9px;background:var(--gold);color:var(--night);font-weight:880;text-shadow:none}
+.jp-start:hover{filter:brightness(1.08)}
+.jp .jp-hero :focus-visible{outline-color:var(--gold)}
+.jp-actions :is(button,a):last-child:hover,.jp .jp-link:hover,.jp .jp-due:hover,.jp-extras a:hover{text-decoration:underline;text-underline-offset:4px}
+.jp-trail{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:15px 3% 21px;isolation:isolate}
+.jp-trail>svg{position:absolute;top:8px;left:0;width:100%;height:50px;z-index:-1;fill:none;stroke:#ffda95;stroke-width:2;stroke-dasharray:4 6;stroke-linecap:round}
+.jp-trail path{vector-effect:non-scaling-stroke}
+.jp .jp-stop{display:flex;flex-direction:column;align-items:center;gap:0;justify-content:start;text-align:center;border-radius:8px;position:relative;text-shadow:0 1px 5px #03142b}
+.jp-stop:nth-of-type(odd){padding-top:18px}
+.jp-stop>span{display:grid;place-items:center;width:44px;height:44px;border:1.5px solid #e9d0a7;color:#ffe2ad;border-radius:50%;background:#0b2b47;box-shadow:0 2px 8px #02152aaa}
+.jp-stop>span svg{width:23px;height:23px}
+.jp-stop.jp-complete>span{background:#14635d;color:white;border-color:#80d9bf}
+.jp-stop[aria-pressed=true]>span{background:var(--gold);border-color:var(--gold);box-shadow:0 0 0 4px #0b1c33,0 0 0 5px #ffdb95,0 0 14px 3px #efbd6480;color:var(--night)}
+.jp-stop strong{margin-top:10px;font-weight:860;font-size:clamp(.96rem,1.65cqw,1.12rem)}
+.jp-stop small{color:#c6d8e5;font-size:.83rem;font-weight:660}
+.jp-stop[aria-pressed=true] strong,.jp-stop:hover strong{color:var(--gold)}
+.jp .jp-try{padding:18px clamp(20px,3cqw,36px);gap:16px;line-height:1.4}
+.jp-try>.jp-icon{color:var(--accent);width:1.45rem;height:1.45rem}
+.jp-try p{color:var(--ink)}
+.jp-try strong{margin-right:6px;color:var(--accent);font-weight:900}
+.jp .jp-link{color:var(--jp-green);font-size:.95rem;min-height:38px;flex:none}
+.jp-try .jp-link{margin-left:auto}
+.jp .jp-options{gap:clamp(20px,4cqw,46px);margin:19px 0 18px;border-bottom:1px solid var(--line);scroll-margin-top:15px}
+.jp .jp-options button{color:var(--copy);position:relative;min-height:54px;padding:0 3px;font-size:1rem;justify-content:center}
+.jp-options b{font-size:.8rem;border-radius:8px;color:var(--hi);background:#dfebdf;padding:3px 8px;font-variant-numeric:tabular-nums}
+.jp .jp-options button:is([aria-pressed=true],:hover){color:var(--jp-green)}
+.jp-options button[aria-pressed=true]::after{content:"";position:absolute;inset:auto 0 -1px;height:3px;background:currentColor}
+.jp-plan{background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:var(--jp-shadow);padding:clamp(17px,2.8cqw,30px)}
+.jp-plan h2{font-size:clamp(1.5rem,3.1cqw,2rem);margin:0}
+.jp-plan>p{margin-top:5px;color:var(--copy)}
+.jp-plan ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;list-style:none;padding:0;margin:18px 0}
+.jp-plan li{display:flex;flex-direction:column;padding:17px;border:1px solid var(--line);border-radius:12px;background:#faf4e5}
+.jp-plan li[aria-current]{background:#e4f1e8;border-color:#5d9480}
+.jp-plan .jp-kicker{color:var(--accent);font-size:.72rem}
+.jp-plan li[aria-current] .jp-kicker{color:var(--jp-green)}
+.jp-plan h3{margin:9px 0;font-size:1.25rem;line-height:1.22}
+.jp-plan li p{font-size:.935rem;line-height:1.5;margin:0 0 16px;color:var(--copy)}
+.jp-plan label{margin-top:auto;display:flex;flex-direction:row;align-items:center;gap:9px;font-size:.91rem;font-weight:820;color:var(--jp-green);cursor:pointer;min-height:38px}
+.jp-plan input{margin:0;accent-color:var(--jp-green);width:20px;height:20px}
+.jp-links,.jp-grades,.jp-courses{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.jp-links{margin-top:12px;gap:5px 26px}
+.jp-grades{border-top:1px solid var(--line);margin-top:8px;padding-top:12px}
+.jp-grades button,.jp-courses>*{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:7px 11px;min-height:38px;background:var(--panel);border:1px solid var(--line);
+  border-radius:8px;font:800 .89rem/1.4 Nunito,system-ui,sans-serif;color:var(--jp-green)
+}
+.jp-grades button{padding:4px;min-width:36px}
+.jp-grades button[aria-current]{color:white;background:var(--jp-green);border-color:var(--jp-green)}
+.jp-grades button:hover,.jp-courses button:hover{color:var(--night);background:var(--gold)}
+.jp-courses{margin-bottom:12px}
+.jp-extras{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:12px;margin:24px 0 16px}
+.jp .jp-extras a{align-items:flex-start;gap:12px;padding:14px 15px;background:#f1e8d5;border-radius:10px;color:var(--ink)}
+.jp-extras svg{color:var(--accent)}
+.jp-extras small{display:block;margin-top:4px;font-size:.85rem;font-weight:650;color:var(--copy)}
+.jp .jp-fine,.jp .jp-note{font-size:.86rem;margin:0;color:var(--copy)}
+@media(prefers-reduced-motion:no-preference){
+  .jp-stop span{transition:transform .17s ease-out}
+  .jp-stop:hover span{transform:translateY(-3px)}
+  .jp-copy{animation:jp-arrive .25s ease-out}
+  @keyframes jp-arrive{from{opacity:.55;transform:translateY(4px)}}
+}
+@container journey (max-width:930px){
+  .jp-plan ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .jp-hero::before{background-size:100% 100%,100% 100%,auto max(282px,33.333cqw);background-position:center,center,76% top}
+  .jp-copy{width:52%}
+  .jp-copy p{font-size:.975rem}
+  .jp .jp-actions{margin-top:16px}
+  .jp .jp-actions .jp-start{padding:12px 16px}
+  .jp .jp-stop strong{font-size:.94rem}
+  .jp-select>span{display:none}
+  .jp-select.jp-goal select{padding-left:40px}
+}
+@container journey (max-width:760px){
+  .jp-heading{margin-bottom:14px}
+  .jp h1{font-size:1.72rem}
+  .jp .jp-picks{gap:8px}
+  .jp .jp-select{font-size:.875rem}
+  .jp .jp-try{gap:9px;font-size:.95rem;flex-wrap:wrap;padding:15px 19px}
+  .jp .jp-try p{flex:1}
+  .jp .jp-try .jp-link{font-size:.87rem}
+  .jp-copy{width:52%;padding:24px 0 0 21px}
+  .jp-copy h2{font-size:2.05rem}
+  .jp-copy p{font-size:.94rem}
+  .jp-copy .jp-kicker{font-size:.69rem;gap:5px;letter-spacing:.07em}
+  .jp-hero::before{background:
+    linear-gradient(0deg,#021933 0,#021933 31%,transparent 59%),
+    linear-gradient(90deg,#031932eb 0%,#031932d9 30%,transparent 69%),
+    url(journey.webp) 81% top / auto 265px no-repeat}
+  .jp .jp-actions :is(button,a){font-size:.91rem}
+  .jp .jp-options{margin-top:14px}
+}
+@container journey (max-width:630px){
+  .jp h1{font-size:1.8rem}
+  .jp .jp-picks{width:100%}
+  .jp .jp-select{flex:1;max-width:42%;font-size:clamp(.74rem,3.58cqw,.93rem)}
+  .jp .jp-goal{flex:1.58;max-width:none}
+  .jp-select>svg:last-child{right:8px}
+  .jp-select>svg:first-child{left:9px}
+  .jp-select select,.jp-select.jp-goal select{padding:8px 22px 8px 10px}
+  .jp-select.jp-goal select{padding-left:31px}
+  .jp-hero::before{background:linear-gradient(0deg,#021933 0,#021933 54%,transparent 83%),url(journey.webp) 90% top / auto 51cqw no-repeat}
+  .jp-copy{width:100%;padding:clamp(98px,33cqw,166px) 19px 0;min-height:0}
+  .jp-copy h2{margin:8px 0;font-size:clamp(1.75rem,7.5cqw,2.2rem)}
+  .jp-copy p{max-width:unset;font-size:.94rem}
+  .jp .jp-actions{gap:15px;margin-top:15px}
+  .jp .jp-actions .jp-start{padding:10px 13px;gap:6px}
+  .jp-copy .jp-kicker{font-size:.68rem}
+  .jp-trail{margin:20px 1% 18px}
+  .jp-stop>span{width:36px;height:36px}
+  .jp-stop>span svg{width:19px;height:19px}
+  .jp .jp-stop{padding:0 2px}
+  .jp-stop:nth-of-type(odd){padding-top:10px}
+  .jp-trail>svg{height:28px;top:9px}
+  .jp .jp-stop strong{margin-top:10px;font-size:clamp(.73rem,3.35cqw,.86rem);overflow-wrap:anywhere}
+  .jp-stop small{display:none}
+  .jp .jp-try{display:grid;grid-template-columns:auto 1fr;align-items:start;padding:15px 16px;gap:4px 9px}
+  .jp .jp-try>.jp-icon{width:18px;margin-top:1px}
+  .jp-try .jp-link{grid-column:2;margin:0;min-height:32px}
+  .jp-plan ol,.jp-extras{grid-template-columns:1fr}
+  .jp-plan li p{margin-bottom:8px}
+  .jp .jp-options{gap:0;justify-content:space-between;margin:11px 0 14px}
+  .jp .jp-options button{font-size:clamp(.81rem,3.8cqw,.96rem);min-height:48px;gap:5px;padding:0}
+  .jp-options b{display:none}
+}
+@container journey (max-width:360px){
+  .jp-goal svg:first-child,.jp .jp-options .jp-icon{display:none}
+  .jp-select.jp-goal select{padding-left:9px}
+  .jp .jp-actions{gap:12px}
+  .jp .jp-actions :is(a,button){font-size:.85rem}
+  .jp-copy .jp-kicker{font-size:.62rem}
+}
+@media(max-width:760px){.jp-wrap{padding-top:15px}}

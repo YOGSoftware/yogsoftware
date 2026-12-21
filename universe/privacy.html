@@ -75,7 +75,7 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><ellipse cx="12" cy="12" rx="12" ry="3.5" transform="rotate(-32 12 12)"/></svg>
       YOG Universe
     </a>
-    <span>Updated <time datetime="2026-12-16">December 16, 2026</time></span>
+    <span>Updated <time datetime="2026-12-20">December 20, 2026</time></span>
   </div>
   <header>
     <h1>Privacy</h1>
@@ -111,7 +111,11 @@
     <div>
       <section id="practice">
         <h2>Practice and deletion</h2>
-        <p><strong>Website math demos.</strong> These static pages save completed checks and the last lesson you opened in each lab in your browser. Importing a progress file reads it on your device. To remove bookmarks and checks for all three demos, open <strong>Progress → Clear progress → Clear all checks</strong>.</p>
+        <p><strong>My learning path.</strong> Your grade, selected goal and project checkmarks stay in this browser profile. Others using the profile can see them after sign-out. Change the goal or uncheck a project on <strong>Goal path</strong>. Switching goals keeps previous checkmarks. The progress map combines local lab checks with School practice for the current account or guest. You can clear site data to remove local choices.</p>
+        <p><strong>Skill checks.</strong> Finished checks save the concept, check type, practice result and day in this browser, along with starred interests and depth choices. School separates these by signed-in account or guest. Other people with access to browser storage may see them. In <strong>Skills → How do my targets work?</strong> choose <strong>Clear checks and interests</strong> to remove this profile’s checks and preferences.</p>
+        <p><strong>Study materials.</strong> Saving, downloading or importing a review sheet keeps a browser copy when storage is available. <strong>Materials → Saved → Remove</strong> deletes that sheet from this browser. Delete downloaded files separately. A shared sheet must match a bundled worksheet. Import checks it locally. Goal guides and worksheets contain educational material without private answers, notes or feelings. Manage invitation packs in <strong>Community → Saved</strong>.</p>
+        <p><strong>Mini-labs and math demos.</strong> Explore saves the selected grade and completed activity checks in this browser. Use <strong>Reset mini-labs</strong> in the footer to remove them. The three math demos save their own checks and bookmarks. To remove those, open <strong>Progress → Clear progress → Clear all checks</strong>. Imported practice files are read locally.</p>
+        <p><strong>Memory log.</strong> When you choose to keep a memory, your browser stores the learning idea, any feeling and note you add, the date, review count and next review date. This log is shared across accounts using this browser profile at the same address, including after sign-out. The app keeps memories out of school submissions and Community packs. Use <strong>Memory log → Edit</strong> or <strong>Delete</strong> for one entry, or <strong>Clear log</strong> for all. Resetting practice leaves the log intact. Exported JSON files include your notes and feelings. Keep them private.</p>
         <p><strong>Study studio.</strong> The open-source studio uses static HTML, CSS and JavaScript. It can save grade band, goals, plans, lesson progress, reflections and course drafts in browser storage. Use <strong>Settings → Reset practice space</strong> to clear this practice record.</p>
         <p><strong>Desktop library.</strong> The full download also runs a Python service on your computer. It handles lesson requests and answer checks locally. Your browser can store grade choices, practice history, study plans and downloaded lesson packs.</p>
         <p>Browser records can last between visits. To remove them, clear site data for the address you used in each browser profile. The website, local app and school site have separate storage. Delete exported files separately. Clearing browser data leaves school databases and backups in place.</p>
@@ -127,7 +131,7 @@
       <section id="school">
         <h2>Schools and accounts</h2>
         <p><strong>Check the address.</strong> If you open School on someone else’s server, that host receives network requests, including your IP address. Even as a guest, you may send grade, state, study preferences, searches and answers so it can show lessons and check work. For the local desktop launcher, these requests go to <code>127.0.0.1</code> on your computer.</p>
-        <p><strong>When you sign in,</strong> the selected server receives your credentials. It keeps account details such as email, display name, password hash and role. School and Quant share an account and session cookie. The studio uses a session token in memory. Sessions default to 24 hours. Sign out on shared devices. If the server cannot confirm sign-out, a session can remain valid until it expires.</p>
+        <p><strong>When you sign in,</strong> the selected server receives your credentials. It keeps account details such as email, display name, password hash and role. School uses a session cookie for this installation. The studio uses a session token in memory. Sessions default to 24 hours. Sign out on shared devices. If the server cannot confirm sign-out, a session can remain valid until it expires.</p>
         <p>The operator can store enrollments, plans, submissions, review comments and in-app credits. Reviewers and administrators can read submitted work across accounts. To manage access and limit abuse, the server also processes technical logs, session records and hashed identifiers derived from network addresses or accounts.</p>
         <p><strong>Who can remove records?</strong> The household or school running the installation controls its database, logs and backups. The desktop default is <code>learning.sqlite3</code> in the profile listed in <strong>GETTING-STARTED.md</strong>. Upgrades may create backups. The app has no scheduled deletion of individual student records. Ask the operator who has access, how long it keeps each copy and how to request changes or deletion.</p>
       </section>

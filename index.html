@@ -68,6 +68,15 @@
         .demo-card img { height: 230px; object-fit: cover; }
         .demo-card-content { padding: 28px; flex-grow: 1; display: flex; flex-direction: column; }
         .demo-card-content p { flex-grow: 1; }
+        .discovery-banner {
+            display:flex; align-items:center; text-align:left; color:#fff7de;
+            padding:clamp(22px,4vw,44px); min-height:clamp(172px,21vw,264px); border-radius:20px;
+            background:linear-gradient(90deg,#0b233c 5%,#0b233cf0 27%,transparent 65%),url(discovery/observatory.webp) 58% center/cover;
+            font:bold clamp(1.65rem,3.5vw,2.7rem)/1.1 Georgia,serif;
+        }
+        .discovery-banner span { max-width:10em; text-wrap:balance; }
+        .discovery-banner:hover, .discovery-banner:focus { color:#ffd384; text-decoration:underline; }
+        @media(max-width:600px){.discovery-banner span{max-width:6em}}
         .defi-step {
             background: rgba(255,255,255,0.06);
             border: 1px solid rgba(255,255,255,0.12);
@@ -165,9 +174,10 @@
                         </p>
                         <div class="mt-4 hero-actions">
                             <a href="https://github.com/YOGSoftware/YOG-Universe/archive/refs/heads/main.zip" class="btn get-zip"><i class="fa fa-download" aria-hidden="true"></i> Download ZIP from GitHub</a>
-                            <a href="/universe/" class="btn">Setup guide</a>
+                            <a href="explore.html" class="btn">Start my learning path →</a>
                         </div>
                         <div class="project-links">
+                            <a href="/universe/">Setup guide</a>
                             <a href="https://github.com/YOGSoftware/YOG-Universe">Source code</a>
                             <a href="https://github.com/YOGSoftware/YOG-Universe/blob/main/LICENSE" rel="license">MIT License</a>
                             <a href="/universe/privacy.html">Privacy</a>
@@ -285,8 +295,9 @@
             <div class="row">
                 <div class="col-lg-12 col-12 text-center mb-5">
                     <h6 data-aos="fade-up" style="color:rgba(255,255,255,0.9); letter-spacing:3px; text-transform:uppercase; font-weight:600; font-size:0.9rem;">Try the Learning Experience</h6>
-                    <h2 data-aos="fade-up" data-aos-delay="200" style="color:#fff; font-size:3rem; font-weight:800; margin-top:15px;">Explore STEM Learning</h2>
-                    <p class="lead" data-aos="fade-up" data-aos-delay="300" style="color:rgba(255,255,255,0.9); max-width:700px; margin:20px auto 0; font-size:1.15rem;">Experience a few of the interactive tools behind YOG Universe.</p>
+                    <h2 data-aos="fade-up" data-aos-delay="200" style="color:#fff; font-size:3rem; font-weight:800; margin-top:15px;">Explore YOG Universe</h2>
+                    <p class="lead" style="color:white;max-width:700px;margin:20px auto;">Try 52 mini-labs in math, science, language arts and social studies. Play together and save favorite discoveries for review.</p>
+                    <a class="discovery-banner" href="explore.html#explore"><span>Choose a grade and play →</span></a>
                 </div>
             </div>
             <div class="row mt-4">
@@ -326,7 +337,7 @@
             </div>
             <div class="row mt-5">
                 <div class="col-lg-12 text-center" data-aos="fade-up" data-aos-delay="700">
-                    <p style="color:rgba(255,255,255,0.95); font-size:1.15rem; margin-bottom:25px; font-weight:500;">Start with a demo. Grow into a complete learning journey.</p>
+                    <p style="color:rgba(255,255,255,0.95); font-size:1.15rem; margin-bottom:25px; font-weight:500;">Back for another round? <a href="explore.html#memories" style="color:white;text-decoration:underline">Open your memory log</a></p>
                     <a href="mailto:office@yogsoftware.com?subject=YOG%20Universe%20Inquiry"
                        class="btn btn-lg"
                        style="font-size:1.25rem; padding:17px 40px; background:#fff; color:#667eea; border-radius:50px; border:none; font-weight:700;">

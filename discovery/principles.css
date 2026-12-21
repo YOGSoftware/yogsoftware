@@ -1,0 +1,12 @@
+.principle {display:grid;gap:10px;padding:12px 0;line-height:1.45;overflow-wrap:anywhere}
+.principle strong {color:var(--subject,var(--hi))}
+.principle ol {margin:0;padding-inline-start:1.35em}
+.principle ol:empty,.principle [role=status]:empty {display:none}
+.principle li::marker {color:var(--hi);font-weight:900}
+.principle .reason-actions {display:flex;gap:8px;flex-wrap:wrap}
+.principle button {padding:9px 12px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);text-align:left;min-height:44px;line-height:1.4;flex:1 1 130px}
+.principle button:hover {border-color:var(--subject,var(--hi))}
+.principle button[aria-pressed=true] {background:#fae6ba}
+.principle [role=status] {color:var(--accent);font-weight:740}
+.principle .reason-finish {border-left:3px solid var(--hi);padding-left:12px}
+.principle a {text-decoration:underline;text-underline-offset:3px;color:var(--hi)}

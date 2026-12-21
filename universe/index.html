@@ -14,6 +14,7 @@
   <header>
     <a href="/" class="brand"><img src="../yog-mark.svg" alt="" width="32" height="32">YOG Software</a>
     <nav aria-label="Download guide">
+      <a href="../explore.html">K–12 learning path</a>
       <a href="#setup">Installation</a>
       <a href="privacy.html">Privacy</a>
     </nav>
@@ -23,12 +24,13 @@
       <div>
         <p class="eyebrow">Open-source K–12 study app</p>
         <h1 id="title">YOG Universe</h1>
-        <p class="lead">Practice in your browser without an account. Download the full library to explore 52 learning units and 156 questions offline after setup.</p>
+        <p class="lead">Practice in your browser without an account. Download the full library to explore 52 learning units and 156 concepts offline after setup.</p>
         <div class="actions">
           <a class="download" href="https://github.com/YOGSoftware/YOG-Universe/archive/refs/heads/main.zip">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg>
             Download ZIP from GitHub
           </a>
+          <a href="../explore.html">Start my learning path</a>
           <a href="https://github.com/YOGSoftware/YOG-Universe">View source</a>
         </div>
         <p class="requires">Windows, macOS and Linux · Python 3.12–3.14</p>
@@ -49,13 +51,25 @@
         </li>
         <li>
           <h3>Start the local service</h3>
-          <p>Open <strong>Start YOG Universe.cmd</strong> on Windows or <strong>Start YOG Universe.command</strong> on macOS. On Linux, run <code>python3 start.py</code> in the extracted folder.</p>
+          <p>Open <strong>Start YOG Universe.cmd</strong> on Windows or <strong>Start YOG Universe.command</strong> on macOS. On macOS or Linux you can also run <code>python3 start.py</code> in a terminal in the extracted folder.</p>
         </li>
         <li>
           <h3>Choose a grade</h3>
           <p>The first launch downloads Python packages and opens School in your browser. Keep the launcher open, choose a grade and try a lesson. Press <kbd>Ctrl+C</kbd> in the launcher to stop.</p>
         </li>
       </ol>
+    </section>
+    <section class="notes" id="invitations" aria-label="Accounts and invitations">
+      <div>
+        <h2>Sign up or get a lesson pack</h2>
+        <p>Choose <strong>Sign up</strong> in School. If registration is closed, ask your school or parent to open it. On your own installation, stop the app and run <strong>Start with Sign Up</strong> for one session.</p>
+        <p>For lessons, ask your teacher or school office for a private invitation and the sender’s address. Open <strong>Community → Use invitation</strong>, paste the invitation and verify the address. A guest can download a pack.</p>
+      </div>
+      <div>
+        <h2>Invite a class</h2>
+        <p>From the extracted folder, an operator can run <code>python3 start.py --create-admin</code> and follow the prompts. Use <code>py -3</code> in place of <code>python3</code> on Windows. Follow the <a href="https://github.com/YOGSoftware/YOG-Universe/blob/main/backend/docs/COMMUNITY.md">materials gateway guide</a> to share across devices.</p>
+        <p>Sign in as the administrator, open <strong>Community → Host a group</strong>, choose grades and create an invitation. Send it privately. It expires after seven days and can be revoked earlier.</p>
+      </div>
     </section>
     <section class="notes" aria-label="More setup options">
       <div>

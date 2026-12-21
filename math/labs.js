@@ -41,7 +41,7 @@ const progress=window.mathProgress(collections,()=>{
 });
 const done=l=>progress.completed(lab,l.id);
 const editionLink = site ? 'universe/index.html' : installed ? '/k12/' : './index.html';
-const homeLink = site ? 'https://yogsoftware.com/#demos' : editionLink;
+const homeLink = installed ? '/k12/' : './explore.html';
 
 function updateCount() {
   $('#tally').innerHTML=icon('medal')+`<span>Progress</span> ${progress.total}/${progress.size}`;
@@ -54,14 +54,16 @@ function mast() {
     <button class="plain" id="tally" data-action="progress" aria-label="View practice progress"></button>
   </div>`;
   $('#foot').innerHTML=`<a href="./math-labs.html">${icon('book')} Math labs</a>
+    <a href="${homeLink}">${icon('compass')} My path</a>
+    <a href="./explore.html#memories">Memory log</a>
     <span id="privacy"></span>
-    ${site ? '<a href="universe/privacy.html#practice">Privacy</a>' : ''}
-    ${site && book ? '' : `<a href="${editionLink}">${site?'Get YOG Universe':installed?'Return to School':'Learning studio'} ${icon('external')}</a>`}`;
+    <a href="${site?'./universe/privacy.html':installed?'/privacy':'./privacy.html'}#practice">Privacy</a>
+    <a href="${editionLink}">${site?'Get YOG Universe':installed?'Return to School':'Learning studio'} ${icon('external')}</a>`;
   updateCount();
 }
 function library() {
   $('#work').innerHTML=`<div class="wrap bookshelf">
-    <div class="kicker">YOG Universe</div><h1>Math labs</h1>
+    <a class="kicker" href="${homeLink}">${icon('left')} My learning path</a><h1>Math labs</h1>
     <div class="books">${books.map(([id,c])=>{
       const last = c.lessons.find(l=>l.id===progress.last(id));
       return `<article><a class="cover" href="./${c.file}" aria-label="Start ${c.name}"><img src="./math/${id}.webp" alt=""></a>
@@ -86,7 +88,7 @@ function render() {
   updateCount();
   document.title=lesson.title+' · '+book.name+' · YOG Universe';
   const course=window.mathCourse[lab][lesson.id];
-  const url=site ? editionLink : `./academy.html?grade=${course.grade}&lane=0&week=${course.week}#courses`;
+  const url=`./explore.html#play/g${course.grade}-math/0`;
   const controls=lesson.controls.map((c,i)=>control(c,i)).join('');
   $('#work').innerHTML=`
     <section class="hero">
@@ -128,9 +130,10 @@ function render() {
           <button class="plain" data-action="example">${icon('book')} ${graph?'Definition & example':'Worked example'}</button>
         </div>
       </article>
+      ${window.mathReasoning(lab,lesson)}
       <div class="extras">
         <button class="plain" data-action="sources">${icon('book')} Sources & reading</button>
-        <a href="${url}">${site?'Download YOG Universe':(course.grade?'Grade '+course.grade:'Kindergarten')+' · '+esc(course.title)} ${icon('external')}</a>
+        <a href="${url}">${course.grade?'Grade '+course.grade:'Kindergarten'} math mini-lab ${icon('arrow')}</a>
       </div>
     </div>`;
   refreshNav();
@@ -304,7 +307,10 @@ function answer(button) {
       `<button class="primary" data-action="next">Next ${book.unit.toLowerCase()} ${icon('arrow')}</button>`:
       remaining?`<a class="primary" href="#${remaining.id}">First unfinished ${book.unit.toLowerCase()} ${icon('arrow')}</a>`:
       `<a class="primary" href="./math-labs.html">Explore other labs ${icon('arrow')}</a>`;
-    $('#after').firstElementChild.focus();
+    const keepsake=document.createElement('div');
+    $('#after').before(keepsake);
+    window.yogMemory.mount(keepsake,{id:lab+'/'+lesson.id,title:lesson.title,idea:lesson.principle});
+    keepsake.querySelector('summary').focus();
   }
 }
 function go(delta){

@@ -1,0 +1,88 @@
+.story-desk {
+  --wash: color-mix(in srgb, var(--hi) 8%, var(--panel));
+  --mark: #f8df9b;
+  display: grid;
+  gap: .9rem;
+  min-width: 0;
+  container-type: inline-size;
+  color: var(--ink);
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.story-desk .story-sheet {
+  display: grid;
+  gap: .65rem;
+  border: 1px solid var(--line);
+  border-radius: 4px 14px 4px 14px;
+  background: var(--panel);
+  padding: clamp(.8rem, 4cqi, 1.5rem);
+  font: 490 clamp(1.12rem, 4.5cqi, 1.38rem)/1.48 var(--serif);
+  box-shadow: 0 3px var(--line);
+}
+.story-sheet small, .story-desk .story-note, .story-desk .story-field {
+  font: 700 .96rem/1.45 Nunito, system-ui, sans-serif;
+  color: var(--copy);
+}
+.story-sheet small {
+  color: var(--accent);
+  font-size: .8rem;
+  font-weight: 870;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+.story-text > div + div, .story-text > mark + div {margin-top: .65rem}
+.story-sheet mark {
+  border-radius: 3px;
+  padding: .02em .13em;
+  color: #38230e;
+  background: var(--mark);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.story-strip, .story-field {display: flex; flex-wrap: wrap; align-items: center; gap: .45rem}
+.story-desk button {
+  font: 775 1rem/1.3 Nunito, system-ui, sans-serif;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 9px;
+  color: var(--ink);
+  min-width: 44px;
+  max-width: 100%;
+  min-height: 44px;
+  text-align: center;
+  padding: .55rem .82rem;
+  box-shadow: 0 2px 0 var(--line);
+  cursor: pointer;
+}
+.story-desk button[aria-pressed=true] {
+  background: var(--hi);
+  color: var(--panel);
+  border-color: var(--hi);
+  box-shadow: inset 0 2px 0 #0002;
+}
+.story-desk button:hover {border-color: var(--hi)}
+.story-desk button:focus-visible, .story-desk input:focus-visible {outline: 3px solid var(--accent); outline-offset: 2px}
+.story-field input {min-width: 5rem; flex: 1; width: 100%; height: 44px; margin: 0 .3rem; accent-color: var(--hi)}
+.story-field output {color: var(--hi); font-weight: 870; font-variant-numeric: tabular-nums}
+.story-roll {display: grid; gap: .5rem}
+.story-roll button {text-align: left}
+.story-sequence {display: grid; gap: .4rem}
+.story-sequence b {margin-right: .4rem; color: var(--hi); font-family: Nunito, system-ui, sans-serif}
+.story-strip .story-tile {font: 600 1.28rem/1.2 var(--serif)}
+.story-picture {display: block; width: 100%; max-width: 380px; margin: 0 auto .65rem; height: auto}
+.story-desk .story-bar {display: flex; gap: 3px; padding-block: .2rem}
+.story-bar i {
+  flex: 1;
+  height: clamp(1.7rem, 8cqi, 2.7rem);
+  border-radius: 3px;
+  background: repeating-linear-gradient(135deg, #fff1 0 3px, #0001 3px 6px), var(--accent);
+}
+.story-bar i[data-first] {background: var(--hi); border-radius: 50%}
+.story-desk .story-feedback {color: var(--hi); padding: .7rem .9rem; background: var(--wash); border-radius: 7px}
+.story-desk .story-answer {font: 600 1.2rem/1.4 var(--serif)}
+@media (prefers-reduced-motion: no-preference) {
+  .story-desk button {transition: transform .15s, background-color .15s}
+  .story-desk button:active {transform: translateY(2px)}
+  .story-sheet mark, .story-sequence {animation: story-print .25s ease-out}
+  @keyframes story-print {from {opacity: .6} to {opacity: 1}}
+}
