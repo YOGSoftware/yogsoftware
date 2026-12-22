@@ -33,6 +33,7 @@ a:focus-visible,summary:focus-visible,button:focus-visible,select:focus-visible,
 .top nav [aria-current],.top nav a:hover,.link,.entry .tools>*{color:var(--accent)}
 .top nav [aria-current]::after{content:"";position:absolute;inset:auto 0 0;background:currentColor;height:3px}
 .top nav b{border-radius:1em;font-size:.8rem;background:var(--accent);color:white;padding:2px 7px}
+.brand img{border-radius:22%}
 .brand{font-weight:900;letter-spacing:-.045em;font-size:1.35rem}
 .portal,.quiet,.primary{justify-content:center;padding:12px 17px;min-height:44px;border-radius:9px}
 .portal,.quiet{border:1px solid var(--line);background:var(--panel);font-size:.94rem}

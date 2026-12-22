@@ -14,6 +14,7 @@ header, footer { padding: 1.35rem 0; justify-content: space-between; }
 header { border-bottom: 1px solid var(--line); }
 footer { border-top: 1px solid var(--line); font-size: .95rem; }
 .brand, footer a:first-child { font-weight: 740; text-decoration: none; color: var(--ink); gap: .6rem; }
+.brand img { border-radius: 22%; }
 a { color: var(--purple); text-underline-offset: .2em; }
 a:hover { text-decoration-thickness: 2px; }
 a:focus-visible { outline: 3px solid #985605; outline-offset: 4px; }
@@ -28,6 +29,7 @@ h3 { font-size: 1.2rem; letter-spacing: -.025em; line-height: 1.3; }
 .actions { margin: 1.6rem 0 .75rem; font-weight: 650; }
 .download { background: var(--purple); color: white; padding: .9rem 1.2rem; border-radius: .6rem; text-decoration: none; gap: .6rem; }
 .download:hover { background: #35257f; }
+.save { display: inline-flex; align-items: center; gap: .45rem; }
 .requires, .license { font-size: .94rem; color: #53516a; }
 .license { margin-top: 1.2rem; max-width: 33rem; }
 figure { overflow: hidden; border-radius: 1.4rem; background: #181536; }
@@ -35,7 +37,7 @@ figure img { display: block; width: 100%; height: auto; }
 aside { display: flex; gap: .85rem; padding: 1.35rem; background: #eeeafb; border-radius: 1rem; }
 aside svg { color: var(--purple); margin-top: .1rem; }
 aside strong { display: block; margin-bottom: .2rem; }
-#setup, .notes { padding: clamp(2.5rem, 5vw, 4rem) 0; }
+#offline, .notes { padding: clamp(2.5rem, 5vw, 4rem) 0; }
 ol { list-style: none; counter-reset: steps; margin: 2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
 li { counter-increment: steps; }
 li::before { content: counter(steps); display: grid; place-items: center; width: 2rem; height: 2rem; background: #ede9fb; border-radius: 50%; color: var(--purple); font-weight: 700; margin-bottom: 1rem; }

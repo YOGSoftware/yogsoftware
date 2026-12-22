@@ -9,7 +9,7 @@ import {progressKey,pathKey} from './path-state.mjs';
 const labs = {...stem,...stories,...models};
 const log = window.yogMemory;
 const site = document.documentElement.dataset.edition === 'site';
-const school = !site && location.pathname.startsWith('/learn/');
+const school = !site && (document.documentElement.dataset.edition === 'portable' || location.pathname.startsWith('/learn/'));
 const home = site ? './index.html' : school ? '/k12/' : './index.html';
 const today = school ? '/k12/' : '#today';
 const community = school ? '/k12/community.html' : '#community';
@@ -69,7 +69,7 @@ function chrome(page) {
   const tabs = [['today','today','Today',today],['explore','compass','Explore','#explore'],['math','math','Math labs','./math-labs.html'],
     ['memories','journal','Memory log','#memories'],['community','group','Community',community]];
   $('#head').innerHTML = `<div class="wrap top">
-    <a class="brand" href="${home}"><img src="./yog-mark.svg" alt="" width="38" height="38">YOG Universe</a>
+    <a class="brand" href="${home}"><img src="./yog-mark.png" alt="" width="38" height="38">YOG Universe</a>
     <nav aria-label="Learning spaces">${tabs.map(([id,glyph,label,url])=>`<a href="${url}" ${page===id?'aria-current="page"':''}>${icon(glyph)}${label}${id==='memories'&&due?`<b aria-label="${due} due">${due}</b>`:''}</a>`).join('')}</nav>
     <a class="portal" href="${site?'./universe/':home}">${site?'Get the app':school?'School':'Studio'} ${icon('right')}</a>
   </div>`;

@@ -2,7 +2,7 @@
 'use strict';
 const {lab,edition} = document.documentElement.dataset;
 const site = edition === 'site';
-const installed = !site && location.pathname.startsWith('/learn/');
+const installed = !site && (document.documentElement.dataset.edition === 'portable' || location.pathname.startsWith('/learn/'));
 const graph = lab === 'function';
 const $ = sel => document.querySelector(sel);
 const esc = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -49,7 +49,7 @@ function updateCount() {
 }
 function mast() {
   $('#mast').innerHTML=`<div class="wrap mast-inner">
-    <a href="${homeLink}" class="brand"><img src="./yog-mark.svg" width="34" height="34" alt="">YOG Universe</a>
+    <a href="${homeLink}" class="brand"><img src="./yog-mark.png" width="34" height="34" alt="">YOG Universe</a>
     <nav aria-label="Math labs">${books.map(([id,c])=>`<a href="./${c.file}" ${id===lab?'aria-current="page"':''}>${icon(id)}${c.short}</a>`).join('')}</nav>
     <button class="plain" id="tally" data-action="progress" aria-label="View practice progress"></button>
   </div>`;

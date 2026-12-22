@@ -57,7 +57,7 @@ p{color:var(--copy);text-wrap:pretty}
 .mast-inner,.mast-inner nav,.paging,.modes,.actions,.tools,.plate-head,.modal-head,.extras,footer,.shelf-tools{display:flex;align-items:center}
 .mast-inner{justify-content:space-between;min-height:65px;gap:20px}
 .brand{font-size:1.2rem;letter-spacing:-.045em;font-weight:860}
-.brand img{width:35px;height:35px}
+.brand img{border-radius:22%;width:35px;height:35px}
 .mast-inner nav{gap:clamp(20px,3vw,52px)}
 .mast-inner nav a{font-size:.96rem;min-height:65px;position:relative;color:var(--copy)}
 .mast-inner nav a[aria-current],.mast-inner nav a:hover,#tally .icon{color:var(--accent)}

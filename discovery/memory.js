@@ -133,7 +133,7 @@
     };
   }
   window.yogMemory = {
-    key, date, day, mount, save, review, restore, download,
+    key, date, day, mount, save, review, restore, download, parse,
     get temporary() { return temporary; },
     list: () => [...read().values()].sort((a,b) => a.due-b.due || b.created-a.created),
     countDue: () => [...read().values()].filter(e => e.due<=day()).length,

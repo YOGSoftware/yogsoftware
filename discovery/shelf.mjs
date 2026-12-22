@@ -8,7 +8,7 @@ const maxSheetBytes = 16 * 1024;
 
 // Only the installed School serves this module. Use the same parser as Community.
 let community;
-if (typeof document !== 'undefined' && (document.body?.dataset.app === 'k12' ||
+if (typeof document !== 'undefined' && document.documentElement.dataset.edition !== 'portable' && (document.body?.dataset.app === 'k12' ||
     (document.documentElement.dataset.edition === 'app' && location.pathname.startsWith('/learn/')))) {
   community = await import('/k12/materials.mjs');
 }
@@ -273,7 +273,7 @@ export function mountShelf(host, {unit, school, labLink}) {
   file.accept = '.txt,text/plain';
   const pick = button('Import a shared sheet', () => file.click());
   foot.append(pick, file);
-  if (school) foot.append(link('Use an invitation →', '/k12/community.html#join'));
+  if (school && community) foot.append(link('Use an invitation →', '/k12/community.html#join'));
   foot.append(el('span', 'Share the downloaded .txt file. It contains no personal notes.'));
   shelf.append(head, message, list, foot);
   host.replaceChildren(shelf);

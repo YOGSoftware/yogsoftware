@@ -4,11 +4,14 @@
     <title>YOG Universe - Decentralized STEM Learning</title>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=Edge">
-    <meta name="description" content="YOG Universe is an open-source K–12 study app. Try math lessons in your browser or download the MIT-licensed software to study offline.">
+    <meta name="description" content="Open YOG Universe in your browser or download one HTML file to study offline. Explore K–12 lessons, labs and practice checks without an account.">
     <meta name="referrer" content="no-referrer">
     <meta name="keywords" content="STEM education, decentralized education, Education Web3, knowledge network, personalized learning">
     <meta name="author" content="YOG Software LLC">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="yog-mark.png" type="image/png">
+    <link rel="apple-touch-icon" href="yog-mark.png">
+    <link rel="manifest" href="universe/manifest.webmanifest">
 
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/font-awesome.min.css">
@@ -109,24 +112,30 @@
             transition: all 0.3s ease;
         }
         .github-btn:hover { transform: translateY(-4px); color: #171717; text-decoration: none; box-shadow: 0 15px 35px rgba(0,0,0,0.25); }
+        .navbar-brand { display: inline-flex; gap: .6rem; align-items: center; padding-block: 0; }
+        .navbar-brand img { border-radius: 22%; box-shadow: 0 0 0 1px #ffffff38; }
         .hero { padding: 7rem 0 3rem; overflow: hidden; }
         .hero-text h1 { font-size: clamp(2rem, 10.8vw, 3.5rem); font-weight: 800; line-height: 1.15; }
         .hero-text h3 { font-size: clamp(1.35rem, 5.8vw, 1.8rem); font-weight: 400; }
         .hero-actions, .project-links { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
         .hero-actions .btn { padding: 14px 20px; color: #fff; border-radius: 50px; font-size: clamp(1rem, 4vw, 1.1rem); font-weight: 700; border: 1px solid rgba(255,255,255,.65); }
-        .hero-actions .get-zip { background: linear-gradient(135deg, #504cc1, #74429b); border-color: transparent; }
+        .hero-actions .open-app { background: linear-gradient(135deg, #504cc1, #74429b); border-color: transparent; }
         .hero-actions .btn:hover { color: #201d3b; background: #fff; }
         .project-links { margin-top: 1rem; gap: 6px 20px; }
         .project-links a { color: #fff; font-weight: 500; text-decoration: underline; text-underline-offset: .22em; }
         .hero-actions a:focus-visible, .project-links a:focus-visible, #contact a:focus-visible { outline: 3px solid #ffc659; outline-offset: 4px; }
         .site-footer a { color: #4f3ab3; font-weight: 600; text-decoration: underline; text-underline-offset: .2em; }
         .site-footer a:focus-visible { outline: 3px solid #4f3ab3; outline-offset: 4px; }
+        @media (min-width: 992px) and (max-width: 1199px) {
+            .navbar-expand-lg .navbar-nav .nav-link { padding-inline: .9rem; }
+        }
         @media (max-width: 991px) {
             .hero-actions, .project-links { justify-content: center; }
             .hero-text, .hero img { max-width: 32rem; margin: auto; }
             .hero img { width: 100%; }
         }
         @media (max-width: 480px) {
+            .navbar-brand { font-size: 1.3rem; }
             .project-links { gap: 8px 14px; font-size: .91rem; }
             .hero-actions { flex-direction: column; }
             .hero-actions .btn { width: min(100%, 19rem); }
@@ -140,7 +149,7 @@
     <!-- NAVIGATION -->
     <nav class="navbar navbar-expand-lg fixed-top">
         <div class="container">
-            <a class="navbar-brand" href="index.html">YOG Software</a>
+            <a class="navbar-brand" href="index.html"><img src="yog-mark.png" width="38" height="38" alt="">YOG Software</a>
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -173,11 +182,12 @@
                             Help shape a more open future for STEM education where students follow their interests, communities share knowledge, and verifiable credentials show what each learner can do.
                         </p>
                         <div class="mt-4 hero-actions">
-                            <a href="https://github.com/YOGSoftware/YOG-Universe/archive/refs/heads/main.zip" class="btn get-zip"><i class="fa fa-download" aria-hidden="true"></i> Download from GitHub</a>
-                            <a href="explore.html" class="btn">Start my learning path →</a>
+                            <a href="universe/YOG-Universe.html" class="btn open-app">Open web app →</a>
+                            <a href="universe/YOG-Universe.html" download="Start YOG Universe.html" class="btn"><i class="fa fa-download" aria-hidden="true"></i> Download for offline use</a>
                         </div>
                         <div class="project-links">
-                            <a href="/universe/">Setup guide</a>
+                            <a href="/universe/">How to start</a>
+                            <a href="/universe/#setup">School setup</a>
                             <a href="https://github.com/YOGSoftware/YOG-Universe">Source code</a>
                             <a href="https://github.com/YOGSoftware/YOG-Universe/blob/main/LICENSE" rel="license">MIT License</a>
                             <a href="/universe/privacy.html">Privacy</a>
