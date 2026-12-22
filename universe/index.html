@@ -5,19 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbfaff">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Open the YOG Universe web app or save a single HTML file for offline learning. No installation or account required.">
-  <title>Open or download YOG Universe · YOG Software</title>
+  <meta name="description" content="Download YOG Universe for Mac, Windows or Linux. Follow the first-launch guide to run School on your computer and study offline after setup.">
+  <title>Download YOG Universe · YOG Software</title>
   <link rel="icon" href="../yog-mark.png" type="image/png">
   <link rel="apple-touch-icon" href="../yog-mark.png">
-  <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="download.css">
 </head>
 <body>
   <header>
     <a href="/" class="brand"><img src="../yog-mark.png" alt="" width="32" height="32">YOG Software</a>
     <nav aria-label="Download guide">
-      <a href="#offline">Offline study</a>
-      <a href="#setup">School setup</a>
+      <a href="#mac">Mac setup</a>
+      <a href="#setup">Command files</a>
       <a href="privacy.html">Privacy</a>
     </nav>
   </header>
@@ -26,64 +25,107 @@
       <div>
         <p class="eyebrow">Open-source K–12 study app</p>
         <h1 id="title">YOG Universe</h1>
-        <p class="lead">Explore 52 K–12 units, try a lab or plan your week. Start in your browser or save one file to study offline.</p>
+        <p class="lead">Run School on your computer. Explore 52 learning units, try a lab or plan your week. After setup, you can study offline as a guest.</p>
         <div class="actions">
-          <a class="download" href="YOG-Universe.html">Open web app <span aria-hidden="true">→</span></a>
-          <a class="save" href="YOG-Universe.html" download="Start YOG Universe.html">
+          <a class="download" href="YOG-Universe-Mac.zip" download>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg>
-            Download for offline use
+            Download for Mac
           </a>
+          <a href="#setup">Windows, Linux &amp; command files</a>
         </div>
-        <p class="requires">No account, Python or command files needed.</p>
-        <p class="license">YOG Universe code is open source under the <a href="https://github.com/YOGSoftware/YOG-Universe/blob/main/LICENSE" rel="license">MIT License</a>. See the <a href="https://github.com/YOGSoftware/YOG-Universe/blob/main/THIRD-PARTY-NOTICES.md">separate notices for learning materials and dependencies</a>.</p>
+        <p class="requires">macOS 13 or later · Apple silicon or Intel · 5.6 MB</p>
+        <p class="approval-link">First time on Mac? <a href="#mac">See how to open and approve the app <span aria-hidden="true">↓</span></a></p>
       </div>
       <figure><img alt="Wooden figure holding a glowing geometric shape" src="universe.jpeg" width="720" height="720"></figure>
     </section>
-    <aside aria-label="Privacy summary">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 4 9 8 11 4-2 8-6 8-11V5zM8.5 12l2.5 2.5 4.5-5"/></svg>
-      <p><strong>Where does my work go?</strong> The web app checks answers in your browser. The website and the downloaded file save progress separately. On a school’s site, its server receives answers even from guests. <a href="privacy.html">Read the privacy notice</a></p>
-    </aside>
-    <section id="offline" aria-labelledby="steps">
-      <h2 id="steps">Study offline</h2>
-      <ol>
-        <li>
-          <h3>Save the HTML file</h3>
-          <p>Choose <strong>Download for offline use</strong> and save the file somewhere you’ll keep it. If you already have the project ZIP, extract it and look for the same file inside.</p>
-        </li>
-        <li>
-          <h3>Double-click to start</h3>
-          <p>Open <strong>Start YOG Universe.html</strong> in your browser. Choose a grade and a goal. Lessons, activities and checks work offline from the first launch.</p>
-        </li>
-        <li>
-          <h3>Keep your progress</h3>
-          <p>Reopen the same file in the same browser with storage enabled. Use <strong>Backup &amp; restore</strong> to move your work between the web app and the file, or before updating.</p>
-        </li>
-      </ol>
+    <section id="mac" aria-labelledby="mac-title">
+      <h2 id="mac-title">Set up YOG Universe on your Mac</h2>
+      <div class="mac-guide">
+        <ol>
+          <li>
+            <h3>Open the app</h3>
+            <p>Unzip <strong>YOG-Universe-Mac.zip</strong>. Drag <strong>YOG Universe.app</strong> to <strong>Applications</strong> and double-click it there. If macOS blocks it, read <a href="#approval">the approval steps</a> before continuing.</p>
+          </li>
+          <li>
+            <h3>Check Python</h3>
+            <p>The app checks for Python 3.12, 3.13 or 3.14. If it’s missing, follow the link to <a href="https://www.python.org/downloads/macos/">python.org</a>, install a supported version, then return to the app and retry.</p>
+          </li>
+          <li>
+            <h3>Choose your grade in School</h3>
+            <p>Choose <strong>Set up and start</strong> when prompted. Stay online while the app downloads Python packages and opens School in your browser. Keep YOG Universe running while you study. Quit the app to stop the local service.</p>
+          </li>
+        </ol>
+        <aside id="approval" aria-labelledby="approval-title">
+          <h3 id="approval-title">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 4 9 8 11 4-2 8-6 8-11V5zM8.5 12l2.5 2.5 4.5-5"/></svg>
+            If macOS can’t verify the app
+          </h3>
+          <p>This build uses an ad hoc signature. It has no Apple Developer ID signature or Apple notarization. Only proceed if you trust the source and are sure the download hasn’t been altered.</p>
+          <p><strong>Stop if macOS reports malware, damage or a threat to your Mac.</strong> On a managed device, ask your administrator for help.</p>
+          <ol>
+            <li>Dismiss the verification alert. Open <strong>System Settings → Privacy &amp; Security</strong>.</li>
+            <li>Scroll to Security. Find <strong>YOG Universe</strong> and choose <strong>Open Anyway</strong> for this app only.</li>
+            <li>Check the app name again and select <strong>Open</strong> to confirm.</li>
+          </ol>
+          <p><a href="https://support.apple.com/en-us/102445">Apple’s guide to opening apps safely <span aria-hidden="true">↗</span></a></p>
+          <details>
+            <summary>Check your download</summary>
+            <p>For an extra check, compare your ZIP with the <a href="YOG-Universe-Mac.zip.sha256">published SHA-256 checksum</a>. In Terminal, type <code>shasum -a 256</code>, add a space, drag the ZIP into the window and press Return. If the numbers and letters differ, stop.</p>
+            <p>A match means you downloaded the same file we published. It does not verify the publisher or replace Apple’s security checks.</p>
+          </details>
+        </aside>
+      </div>
     </section>
-    <section class="notes" id="setup" aria-label="Optional School service">
-      <div>
-        <h2>Need a School account?</h2>
-        <p>Use the optional Python service for sign-in, invitation packs, reviewed work and credits. If your school runs it, open the address they give you.</p>
-        <p><a href="https://github.com/YOGSoftware/YOG-Universe/archive/refs/heads/main.zip">Download the project ZIP from GitHub</a> · <a href="https://github.com/YOGSoftware/YOG-Universe">View source</a></p>
+    <section id="setup" aria-labelledby="setup-title">
+      <h2 id="setup-title">Use the command files</h2>
+      <p>On Windows, macOS or Linux, you can start the same local School service from the project folder.</p>
+      <div class="actions">
+        <a class="download" href="https://github.com/YOGSoftware/YOG-Universe/archive/refs/heads/main.zip">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg>
+          Download project ZIP
+        </a>
+        <a href="https://github.com/YOGSoftware/YOG-Universe">View source on GitHub</a>
       </div>
-      <div>
-        <h2>Run the service locally</h2>
-        <p>Extract the ZIP and install <a href="https://www.python.org/downloads/">Python 3.12–3.14</a>. In the extracted folder, run <code>python3 start.py</code> on macOS or Linux, or <code>py -3 start.py</code> on Windows.</p>
-        <p>The first run downloads packages and opens School. Keep the terminal open and press <kbd>Ctrl+C</kbd> to stop. See the <a href="https://github.com/YOGSoftware/YOG-Universe/blob/main/GETTING-STARTED.md">full setup guide</a> for offline installation.</p>
+      <p>Extract the entire ZIP, open <strong>YOG-Universe-main</strong> and install <a href="https://www.python.org/downloads/">Python 3.12–3.14</a> if needed. Choose the instructions for your computer.</p>
+      <div class="systems">
+        <div>
+          <h3>Windows</h3>
+          <p>Double-click <strong>Start YOG Universe.cmd</strong> or run <code>py -3 start.py</code> in the extracted folder.</p>
+        </div>
+        <div>
+          <h3>macOS</h3>
+          <p>Double-click <strong>Start YOG Universe.command</strong>. If macOS can’t verify it, follow the <a href="#approval">approval steps</a> for that file.</p>
+        </div>
+        <div>
+          <h3>Linux</h3>
+          <p>Open a terminal in the extracted folder and run <code>python3 start.py</code>. Make sure your Python installation includes <code>venv</code>.</p>
+        </div>
       </div>
+      <p>The first run downloads packages and opens School. Keep the terminal open while studying. Press <kbd>Ctrl+C</kbd> there to stop. See the <a href="https://github.com/YOGSoftware/YOG-Universe/blob/main/GETTING-STARTED.md">full setup guide</a> for offline installation.</p>
     </section>
     <section class="notes" id="invitations" aria-label="Accounts and invitations">
       <div>
         <h2>Sign up or get a lesson pack</h2>
-        <p>Choose <strong>Sign up</strong> in the School service. If registration is closed, ask your school or parent to open it. On your own installation, stop the service and run <code>python3 start.py --allow-registration</code> for one session.</p>
+        <p>Choose <strong>Sign up</strong> in School. If registration is closed, ask your school or parent to open it. On your own installation, stop the service and run <strong>Start with Sign Up</strong> from the <a href="#setup">project ZIP</a> on Mac or Windows. On Linux, run <code>python3 start.py --allow-registration</code>. This opens registration for one session.</p>
         <p>For lessons, ask your teacher or school office for a private invitation and the sender’s address. Open <strong>Community → Use invitation</strong>, paste the invitation and verify the address. A guest can download a pack.</p>
       </div>
       <div>
         <h2>Invite a class</h2>
-        <p>From the extracted folder, an operator can run <code>python3 start.py --create-admin</code> and follow the prompts. Use <code>py -3</code> in place of <code>python3</code> on Windows. Follow the <a href="https://github.com/YOGSoftware/YOG-Universe/blob/main/backend/docs/COMMUNITY.md">materials gateway guide</a> to share across devices.</p>
+        <p>From the extracted project folder, an operator can run <code>python3 start.py --create-admin</code> and follow the prompts. Use <code>py -3</code> in place of <code>python3</code> on Windows. Follow the <a href="https://github.com/YOGSoftware/YOG-Universe/blob/main/backend/docs/COMMUNITY.md">materials gateway guide</a> to share across devices.</p>
         <p>Sign in as the administrator, open <strong>Community → Host a group</strong>, choose grades and create an invitation. Send it privately. It expires after seven days and can be revoked earlier.</p>
       </div>
     </section>
+    <section class="notes" aria-label="Your data and backups">
+      <div>
+        <h2>Where does my work go?</h2>
+        <p>When you run School locally, your computer checks your answers and your browser can save guest progress. If you use a school’s site, its server receives your answers even as a guest. <a href="privacy.html">Read the privacy notice</a></p>
+      </div>
+      <div>
+        <h2>Used the earlier web app?</h2>
+        <p>Your progress doesn’t transfer to local School automatically. For a backup, open the <a href="YOG-Universe.html">legacy web app</a> or your original HTML file in the same browser profile. Choose <strong>Backup &amp; restore → Download backup</strong> and keep the file private.</p>
+      </div>
+    </section>
+    <p class="license">YOG Universe’s original code is available under the <a href="https://github.com/YOGSoftware/YOG-Universe/blob/main/LICENSE" rel="license">MIT License</a>. See the <a href="https://github.com/YOGSoftware/YOG-Universe/blob/main/THIRD-PARTY-NOTICES.md">notices for learning materials and dependencies</a>.</p>
   </main>
   <footer>
     <a href="/">YOG Software LLC</a>

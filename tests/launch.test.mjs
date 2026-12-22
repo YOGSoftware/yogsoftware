@@ -7,18 +7,31 @@ import {spawnSync} from 'node:child_process';
 const root = new URL('../', import.meta.url);
 const file = new URL('universe/YOG-Universe.html', root);
 
-test('both launch pages offer the same app for opening and saving', () => {
-  for (const path of ['index.html', 'universe/index.html']) {
-    const base = new URL(path, root);
-    const page = readFileSync(base, 'utf8');
-    const actions = [...page.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>/g)]
-      .filter(([,href]) => new URL(href, base).href === file.href);
-    assert.equal(actions.length, 2, path);
-    assert.equal(actions.filter(([tag]) => tag.includes('download="Start YOG Universe.html"')).length, 1);
-    assert.equal(actions.filter(([tag]) => !/\sdownload\b/.test(tag)).length, 1);
-  }
+test('the main download guide offers local launchers and Mac approval help', () => {
+  const home = readFileSync(new URL('index.html', root), 'utf8');
+  assert.match(home, /href="universe\/"/);
+  assert.ok(!home.includes('YOG-Universe.html'));
   const guide = readFileSync(new URL('universe/index.html', root), 'utf8');
   assert.ok(guide.includes('https://github.com/YOGSoftware/YOG-Universe/archive/refs/heads/main.zip'));
+  for (const label of ['Start YOG Universe.command', 'Start YOG Universe.cmd', 'python3 start.py',
+      'Open Anyway', 'https://support.apple.com/en-us/102445', 'YOG-Universe-Mac.zip.sha256',
+      'href="YOG-Universe-Mac.zip"', 'href="YOG-Universe.html"']) {
+    assert.ok(guide.includes(label), label);
+  }
+  assert.ok(!guide.includes('rel="manifest"'));
+});
+
+test('the Mac archive matches its published checksum and includes the app, notices and guide', () => {
+  const archive = 'universe/YOG-Universe-Mac.zip';
+  const bytes = readFileSync(new URL(archive, root));
+  const hash = createHash('sha256').update(bytes).digest('hex');
+  assert.equal(readFileSync(new URL(archive + '.sha256', root), 'utf8').trim(), hash + '  YOG-Universe-Mac.zip');
+  // Entries in the ZIP central directory always contain the uncompressed names.
+  for (const path of ['Read Me First.txt', 'LICENSE', 'THIRD-PARTY-NOTICES.md',
+      'YOG Universe.app/Contents/MacOS/YOGUniverse', 'Resources/YOG/start.py',
+      'timebound-fraunces-license.txt', 'timebound-nunito-license.txt']) {
+    assert.ok(bytes.includes(Buffer.from(path)), path);
+  }
 });
 
 test('the website and offline app use the same YOG Universe icon', () => {
@@ -37,7 +50,7 @@ test('the website and offline app use the same YOG Universe icon', () => {
   assert.ok(head.includes(`href="${data}"`), 'embed the current icon in the download');
 });
 
-test('the installed app opens YOG Universe with the correct PNG icon sizes', () => {
+test('the legacy web app opens YOG Universe with the correct PNG icon sizes', () => {
   const url = new URL('universe/manifest.webmanifest', root);
   const manifest = JSON.parse(readFileSync(url, 'utf8'));
   assert.equal(new URL(manifest.start_url, url).href, file.href);
@@ -52,7 +65,7 @@ test('the installed app opens YOG Universe with the correct PNG icon sizes', () 
   }
 });
 
-test('the offline download contains a complete inline program allowed by its content policy', () => {
+test('the legacy HTML contains a complete inline program allowed by its content policy', () => {
   const html = readFileSync(file, 'utf8').replaceAll('\r\n', '\n');
   const scripts = [...html.matchAll(/<script type="module">([\s\S]*?)<\/script>/g)];
   assert.equal(scripts.length, 1);
